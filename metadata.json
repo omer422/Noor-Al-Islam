@@ -1,0 +1,6 @@
+{
+  "name": "Noor Al Islam",
+  "description": "An Islamic study companion featuring daily Hijri dates, Kalima, daily Ayah and Hadith, and the complete 114-Surah Quran reader with multilingual translations and audio recitation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

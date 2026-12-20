@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Noor Al Islam</string>
+    <string name="cd_splash_emblem">Noor Al Islam — Learn, Reflect, Grow</string>
+    <string name="cd_back_home">Back to Home</string>
+    <string name="cd_back_surahs">Back to 114 Surahs</string>
+    <string name="cd_rewind_audio">Rewind 10 seconds</string>
+    <string name="cd_forward_audio">Forward 10 seconds</string>
+    <string name="cd_play_recitation">Play Surah Recitation</string>
+    <string name="cd_pause_recitation">Pause Surah Recitation</string>
+    <string name="cd_select_language">Select translation language</string>
+    <string name="loading_quran_text">Loading verified Quranic text and translations…</string>
+    <string name="retry">Retry</string>
+    <string name="cd_select_reciter">Select Quran reciter</string>
+    <string name="cd_playback_speed">Change playback speed</string>
+    <string name="cd_toggle_auto_next">Toggle auto-play next Surah</string>
+    <string name="cd_download_surah">Download Surah for offline listening</string>
+    <string name="cd_cancel_download">Cancel Surah download</string>
+    <string name="cd_delete_download">Remove offline Surah download</string>
+    <string name="cd_play_ayah">Play from this Ayah</string>
+    <string name="cd_open_active_surah">Open playing Surah</string>
+    <string name="cd_stop_recitation">Stop recitation</string>
+    <string name="reciter_picker_title">Select Reciter</string>
+    <string name="playback_speed_title">Playback Speed</string>
+    <string name="jump_to_playing_ayah">Jump to Playing Ayah</string>
+    <string name="offline_ready">Offline</string>
+    <string name="auto_next_label">Auto-next</string>
+</resources>
